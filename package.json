@@ -1,0 +1,32 @@
+{
+  "name": "dau-truong-on-thi-server",
+  "version": "1.0.0",
+  "description": "Backend server for Đấu Trường Ôn Thi Vào 10 app - handles register/login",
+  "main": "server.mjs",
+  "type": "module",
+  "scripts": {
+    "start": "python -m http.server 8000",
+    "dev": "python -m http.server 8000"
+  },
+  "keywords": [
+    "education",
+    "exam",
+    "quiz",
+    "vietnam"
+  ],
+  "author": "BLACKBOXAI Assisted",
+  "license": "MIT",
+  "dependencies": {
+    "@capacitor/android": "^8.3.0",
+    "@capacitor/cli": "^8.3.0",
+    "@capacitor/core": "^8.3.0",
+    "cors": "^2.8.5",
+    "express": "^4.19.2",
+    "express-rate-limit": "^8.3.2",
+    "express-validator": "^7.3.2",
+    "validator": "^13.15.35"
+  },
+  "devDependencies": {
+    "nodemon": "^3.0.2"
+  }
+}
